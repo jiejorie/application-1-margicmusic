@@ -1,4 +1,10 @@
 <resources>
     <string name="app_name">App 1 - Music Recommendation</string>
 
+        <string name="modal_text">
+            Welcome to the MargicMusic app! This music app allows users to explore a variety of interesting melodies.
+            \n\nThese songs were all carefully handpicked for your enjoyment. All of which were recommended by yours truly, Margie.
+            \n\nAll you need to do is select a mood and genre then submit! And just like magic, a song will appear above. It’s really that simple!
+            \n\nWhen you get your desired song, feel free to have a listen using the provided media control buttons. Enjoy!
+        </string>
 </resources>
